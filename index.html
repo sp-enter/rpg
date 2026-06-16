@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rejoice Okorie — RPG Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="nav-emblem">⚔</span>
+        <span class="nav-name">REJOICE.EXE</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero"         class="nav-a">Character</a></li>
+        <li><a href="#skills"       class="nav-a">Stats</a></li>
+        <li><a href="#quests"       class="nav-a">Quests</a></li>
+        <li><a href="#timeline"     class="nav-a">History</a></li>
+        <li><a href="#inventory"    class="nav-a">Inventory</a></li>
+        <li><a href="#achievements" class="nav-a">Badges</a></li>
+        <li><a href="#contact"      class="nav-a">Boss Room</a></li>
+      </ul>
+      <div class="nav-lvl"><span class="lvl-badge">LVL 22</span></div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero"         class="mob-a">Character</a>
+      <a href="#skills"       class="mob-a">Stats</a>
+      <a href="#quests"       class="mob-a">Quests</a>
+      <a href="#timeline"     class="mob-a">History</a>
+      <a href="#inventory"    class="mob-a">Inventory</a>
+      <a href="#achievements" class="mob-a">Badges</a>
+      <a href="#contact"      class="mob-a">Boss Room</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-inner">
+
+      <!-- Left: Character Card -->
+      <div class="char-card" id="charCard">
+        <div class="char-card-corner tl"></div>
+        <div class="char-card-corner tr"></div>
+        <div class="char-card-corner bl"></div>
+        <div class="char-card-corner br"></div>
+        <div class="char-card-glow"></div>
+
+        <div class="char-top">
+          <div class="char-class-badge">FULL-STACK DEVELOPER</div>
+          <div class="char-rank-badge">ELITE CREATOR</div>
+        </div>
+
+        <div class="char-avatar-wrap">
+          <div class="char-avatar-ring outer"></div>
+          <div class="char-avatar-ring mid"></div>
+          <div class="char-avatar-ring inner"></div>
+          <div class="char-avatar">
+            <div class="char-avatar-initials">RO</div>
+          </div>
+          <div class="char-status-dot"></div>
+          <div class="char-status-label">ONLINE</div>
+        </div>
+
+        <h1 class="char-name">Rejoice Okorie</h1>
+
+        <div class="char-level-row">
+          <span class="level-icon">⭐</span>
+          <span class="level-label">LEVEL</span>
+          <span class="level-num">22</span>
+          <span class="level-label">DEVELOPER</span>
+        </div>
+
+        <div class="xp-section">
+          <div class="xp-label-row">
+            <span>XP</span>
+            <span id="xpText">0 / 10000</span>
+          </div>
+          <div class="xp-bar-wrap">
+            <div class="xp-bar" id="xpBar"></div>
+            <div class="xp-particles" id="xpParticles"></div>
+          </div>
+          <div class="xp-percent" id="xpPercent">0%</div>
+        </div>
+
+        <div class="char-stats-mini">
+          <div class="mini-stat">
+            <span class="mini-icon">🏛</span>
+            <div>
+              <div class="mini-label">GUILD</div>
+              <div class="mini-val">Independent Creator</div>
+            </div>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-icon">⚡</span>
+            <div>
+              <div class="mini-label">SPEC</div>
+              <div class="mini-val">Web · Mobile · UI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Hero Text -->
+      <div class="hero-text">
+        <div class="hero-tag">// NEW GAME STARTED</div>
+        <h2 class="hero-heading">
+          <span class="hero-heading-line">Welcome to the</span>
+          <span class="hero-heading-accent glitch" data-text="DEVELOPER'S REALM">DEVELOPER'S REALM</span>
+        </h2>
+        <p class="hero-desc">
+          You have entered the world of <strong>Rejoice Okorie</strong> — a Full-Stack Developer
+          who forges web applications, mobile apps, and digital experiences
+          from the raw materials of code. Every project is a quest. Every skill, a power earned.
+        </p>
+        <div class="hero-attr-row">
+          <div class="attr-pill"><span class="attr-dot cyan"></span>PHP</div>
+          <div class="attr-pill"><span class="attr-dot gold"></span>JavaScript</div>
+          <div class="attr-pill"><span class="attr-dot purple"></span>Flutter</div>
+          <div class="attr-pill"><span class="attr-dot cyan"></span>UI Design</div>
+        </div>
+        <div class="hero-actions">
+          <a href="#quests"  class="btn btn-primary">⚔ View Quests</a>
+          <a href="#contact" class="btn btn-ghost">💬 Challenge Me</a>
+        </div>
+        <div class="hero-floating-stats">
+          <div class="fstat"><span class="fstat-n" data-target="15">0</span><span class="fstat-l">Projects</span></div>
+          <div class="fstat"><span class="fstat-n" data-target="3">0</span><span class="fstat-l">Years Exp</span></div>
+          <div class="fstat"><span class="fstat-n" data-target="100">0</span><span class="fstat-l">% Passion</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-prompt">
+      <span>BEGIN ADVENTURE</span>
+      <div class="scroll-chevrons"><span>❯</span><span>❯</span><span>❯</span></div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">// CHARACTER STATS</div>
+        <h2 class="section-title">SKILL <span class="accent-text">ATTRIBUTES</span></h2>
+        <p class="section-sub">Each stat represents a mastered discipline. Hover to reveal power.</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-skill="88">
+          <div class="skill-icon-wrap strength">
+            <span class="skill-icon">⚔</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">STRENGTH</div>
+                <div class="skill-name">HTML5</div>
+              </div>
+              <div class="skill-pts">88</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="88"></div>
+            </div>
+            <div class="skill-desc">Semantic markup & accessible document structure</div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="82">
+          <div class="skill-icon-wrap agility">
+            <span class="skill-icon">💨</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">AGILITY</div>
+                <div class="skill-name">CSS3 / Styling</div>
+              </div>
+              <div class="skill-pts">82</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="82"></div>
+            </div>
+            <div class="skill-desc">Responsive layouts, animations, and visual design</div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="79">
+          <div class="skill-icon-wrap intelligence">
+            <span class="skill-icon">🧠</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">INTELLIGENCE</div>
+                <div class="skill-name">JavaScript</div>
+              </div>
+              <div class="skill-pts">79</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="79"></div>
+            </div>
+            <div class="skill-desc">DOM manipulation, APIs, async logic & interactivity</div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="85">
+          <div class="skill-icon-wrap magic">
+            <span class="skill-icon">🔮</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">MAGIC</div>
+                <div class="skill-name">PHP</div>
+              </div>
+              <div class="skill-pts">85</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="85"></div>
+            </div>
+            <div class="skill-desc">Server-side logic, databases & backend architecture</div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="91">
+          <div class="skill-icon-wrap crafting">
+            <span class="skill-icon">🎨</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">CRAFTING</div>
+                <div class="skill-name">UI/UX Design</div>
+              </div>
+              <div class="skill-pts">91</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="91"></div>
+            </div>
+            <div class="skill-desc">User interfaces that are both beautiful and functional</div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="72">
+          <div class="skill-icon-wrap alchemy">
+            <span class="skill-icon">⚗</span>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header-row">
+              <div>
+                <div class="skill-attr">ALCHEMY</div>
+                <div class="skill-name">Flutter</div>
+              </div>
+              <div class="skill-pts">72</div>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar" data-w="72"></div>
+            </div>
+            <div class="skill-desc">Cross-platform mobile app development in Dart</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ QUESTS ══════════════ -->
+  <section id="quests">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">// QUEST LOG</div>
+        <h2 class="section-title">ACTIVE <span class="accent-text">QUESTS</span></h2>
+        <p class="section-sub">Every project is an adventure. These are the chronicles.</p>
+      </div>
+
+      <div class="quest-tabs">
+        <button class="q-tab active" data-tab="main">⚔ Main Quests</button>
+        <button class="q-tab" data-tab="side">🗡 Side Quests</button>
+      </div>
+
+      <div class="quest-panel active" id="tab-main">
+        <div class="quests-grid">
+
+          <div class="quest-card completed">
+            <div class="quest-gold-badge">🏆 COMPLETED</div>
+            <div class="quest-diff diff-hard">HARD</div>
+            <div class="quest-icon">🏋</div>
+            <h3 class="quest-name">Aura Fitness Website</h3>
+            <p class="quest-desc">A full fitness platform with workout tracking, membership plans, and responsive landing pages built to convert visitors into members.</p>
+            <div class="quest-tags">
+              <span class="q-tag">HTML</span><span class="q-tag">CSS</span><span class="q-tag">PHP</span><span class="q-tag">MySQL</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +500 XP</div>
+              <div class="quest-status status-done">✔ Done</div>
+            </div>
+          </div>
+
+          <div class="quest-card completed">
+            <div class="quest-gold-badge">🏆 COMPLETED</div>
+            <div class="quest-diff diff-medium">MEDIUM</div>
+            <div class="quest-icon">✍</div>
+            <h3 class="quest-name">Praizy Writes Blog</h3>
+            <p class="quest-desc">A modern personal blog platform with a custom CMS, category filtering, search functionality, and social sharing integrations.</p>
+            <div class="quest-tags">
+              <span class="q-tag">PHP</span><span class="q-tag">JavaScript</span><span class="q-tag">CSS</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +350 XP</div>
+              <div class="quest-status status-done">✔ Done</div>
+            </div>
+          </div>
+
+          <div class="quest-card completed">
+            <div class="quest-gold-badge">🏆 COMPLETED</div>
+            <div class="quest-diff diff-legendary">LEGENDARY</div>
+            <div class="quest-icon">🔬</div>
+            <h3 class="quest-name">MedLab Management System</h3>
+            <p class="quest-desc">Full-scale laboratory information management system — patient records, test orders, result delivery, and billing — for a medical facility.</p>
+            <div class="quest-tags">
+              <span class="q-tag">PHP</span><span class="q-tag">MySQL</span><span class="q-tag">JS</span><span class="q-tag">HTML</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +800 XP</div>
+              <div class="quest-status status-done">✔ Done</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="quest-panel" id="tab-side">
+        <div class="quests-grid">
+
+          <div class="quest-card completed">
+            <div class="quest-gold-badge">🏆 COMPLETED</div>
+            <div class="quest-diff diff-easy">EASY</div>
+            <div class="quest-icon">🎴</div>
+            <h3 class="quest-name">Portfolio Projects</h3>
+            <p class="quest-desc">Collection of personal portfolio sites for clients and self-branding, showcasing various design aesthetics and development techniques.</p>
+            <div class="quest-tags">
+              <span class="q-tag">HTML</span><span class="q-tag">CSS</span><span class="q-tag">JS</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +200 XP</div>
+              <div class="quest-status status-done">✔ Done</div>
+            </div>
+          </div>
+
+          <div class="quest-card completed">
+            <div class="quest-gold-badge">🏆 COMPLETED</div>
+            <div class="quest-diff diff-medium">MEDIUM</div>
+            <div class="quest-icon">🖼</div>
+            <h3 class="quest-name">UI Concepts & Designs</h3>
+            <p class="quest-desc">Experimental UI design concepts including dashboards, landing pages, mobile app screens, and design system components in Figma.</p>
+            <div class="quest-tags">
+              <span class="q-tag">Figma</span><span class="q-tag">UI/UX</span><span class="q-tag">CSS</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +280 XP</div>
+              <div class="quest-status status-done">✔ Done</div>
+            </div>
+          </div>
+
+          <div class="quest-card in-progress">
+            <div class="quest-diff diff-hard">HARD</div>
+            <div class="quest-icon">📱</div>
+            <h3 class="quest-name">Flutter Mobile App</h3>
+            <p class="quest-desc">Cross-platform mobile application exploring Flutter/Dart for iOS & Android. An ongoing journey into mobile-first experiences.</p>
+            <div class="quest-tags">
+              <span class="q-tag">Flutter</span><span class="q-tag">Dart</span><span class="q-tag">Firebase</span>
+            </div>
+            <div class="quest-footer">
+              <div class="quest-reward">💰 Reward: +600 XP</div>
+              <div class="quest-status status-progress">⚡ In Progress</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TIMELINE ══════════════ -->
+  <section id="timeline">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">// ADVENTURE HISTORY</div>
+        <h2 class="section-title">THE <span class="accent-text">JOURNEY</span></h2>
+        <p class="section-sub">A map of every milestone conquered on the path to mastery.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-path"></div>
+
+        <div class="timeline-item tl-left reveal-tl">
+          <div class="tl-node">
+            <div class="tl-node-ring"></div>
+            <div class="tl-node-inner">⚡</div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year">2023</div>
+            <div class="tl-title">The Awakening</div>
+            <p class="tl-desc">Began the journey — learning design fundamentals, colour theory, typography, and the principles of visual communication. The hero's story begins.</p>
+            <div class="tl-tags"><span class="q-tag">Design</span><span class="q-tag">Figma</span></div>
+            <div class="tl-xp">+200 XP Earned</div>
+          </div>
+        </div>
+
+        <div class="timeline-item tl-right reveal-tl">
+          <div class="tl-node">
+            <div class="tl-node-ring"></div>
+            <div class="tl-node-inner">🌐</div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year">2024</div>
+            <div class="tl-title">First Conquest</div>
+            <p class="tl-desc">Built the first professional website — a complete client project with custom design, responsive layout, and live deployment. The realm was entered.</p>
+            <div class="tl-tags"><span class="q-tag">HTML</span><span class="q-tag">CSS</span><span class="q-tag">JavaScript</span></div>
+            <div class="tl-xp">+450 XP Earned</div>
+          </div>
+        </div>
+
+        <div class="timeline-item tl-left reveal-tl">
+          <div class="tl-node">
+            <div class="tl-node-ring"></div>
+            <div class="tl-node-inner">🔮</div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year">2025</div>
+            <div class="tl-title">The Magic Unlocked</div>
+            <p class="tl-desc">Created full PHP applications — database-connected, dynamic, and production-ready. Backend power was added to the arsenal. MedLab & Aura Fitness conquered.</p>
+            <div class="tl-tags"><span class="q-tag">PHP</span><span class="q-tag">MySQL</span><span class="q-tag">Backend</span></div>
+            <div class="tl-xp">+800 XP Earned</div>
+          </div>
+        </div>
+
+        <div class="timeline-item tl-right reveal-tl active-node">
+          <div class="tl-node">
+            <div class="tl-node-ring"></div>
+            <div class="tl-node-inner">📱</div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year current-year">2026 — NOW</div>
+            <div class="tl-title">The Mobile Frontier</div>
+            <p class="tl-desc">Venturing into mobile app development with Flutter — exploring cross-platform possibilities and bringing web skills into the native app world. Quest active.</p>
+            <div class="tl-tags"><span class="q-tag">Flutter</span><span class="q-tag">Dart</span><span class="q-tag">Mobile</span></div>
+            <div class="tl-xp pulse-text">⚡ ACTIVE QUEST</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ INVENTORY ══════════════ -->
+  <section id="inventory">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">// INVENTORY</div>
+        <h2 class="section-title">EQUIPMENT <span class="accent-text">&amp; TOOLS</span></h2>
+        <p class="section-sub">Every craftsman's arsenal. Hover an item to inspect it.</p>
+      </div>
+      <div class="inventory-grid">
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity legendary">LEGENDARY</div>
+          <div class="inv-icon">🖥</div>
+          <div class="inv-name">VS Code</div>
+          <div class="inv-type">Primary Weapon</div>
+          <div class="inv-tooltip">The weapon of choice. Extensions loaded. Snippets armed. Dark theme always.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity epic">EPIC</div>
+          <div class="inv-icon">🌿</div>
+          <div class="inv-name">Git</div>
+          <div class="inv-type">Version Control</div>
+          <div class="inv-tooltip">Branch, commit, merge, repeat. Time-travel for code.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity epic">EPIC</div>
+          <div class="inv-icon">🐙</div>
+          <div class="inv-name">GitHub</div>
+          <div class="inv-type">Repository Vault</div>
+          <div class="inv-tooltip">Where code lives, breathes, and gets reviewed by the world.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity rare">RARE</div>
+          <div class="inv-icon">🎨</div>
+          <div class="inv-name">Figma</div>
+          <div class="inv-type">Design Forge</div>
+          <div class="inv-tooltip">Where every pixel starts its life. Frames, components, and prototypes.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity rare">RARE</div>
+          <div class="inv-icon">🖼</div>
+          <div class="inv-name">Photoshop</div>
+          <div class="inv-type">Image Arcane</div>
+          <div class="inv-tooltip">Photo manipulation, compositing, and asset creation at the highest level.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity rare">RARE</div>
+          <div class="inv-icon">✏</div>
+          <div class="inv-name">Illustrator</div>
+          <div class="inv-type">Vector Scroll</div>
+          <div class="inv-tooltip">Logos, icons, and infinite-scale vector artwork live here.</div>
+        </div>
+
+        <div class="inv-slot equipped">
+          <div class="inv-rarity uncommon">UNCOMMON</div>
+          <div class="inv-icon">📱</div>
+          <div class="inv-name">Flutter</div>
+          <div class="inv-type">Mobile Relic</div>
+          <div class="inv-tooltip">Craft once, run everywhere. iOS and Android from a single codebase.</div>
+        </div>
+
+        <div class="inv-slot empty">
+          <div class="inv-empty-icon">＋</div>
+          <div class="inv-name">Slot Open</div>
+        </div>
+
+        <div class="inv-slot empty">
+          <div class="inv-empty-icon">＋</div>
+          <div class="inv-name">Slot Open</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ACHIEVEMENTS ══════════════ -->
+  <section id="achievements">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">// ACHIEVEMENT LOG</div>
+        <h2 class="section-title">UNLOCKED <span class="accent-text">BADGES</span></h2>
+        <p class="section-sub">Honours earned through dedication, shipped code, and sleepless nights.</p>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="ach-card unlocked reveal-ach" data-delay="0">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🏆</div>
+          <div class="ach-name">First Website Created</div>
+          <div class="ach-desc">Deployed a live website and made the internet a little more interesting.</div>
+          <div class="ach-rarity ach-gold">GOLD</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="1">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🎨</div>
+          <div class="ach-name">100+ Design Projects</div>
+          <div class="ach-desc">Shipped over a hundred design pieces across clients and personal work.</div>
+          <div class="ach-rarity ach-gold">GOLD</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="2">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🔮</div>
+          <div class="ach-name">PHP Developer</div>
+          <div class="ach-desc">Mastered server-side sorcery — building full backend systems with PHP &amp; MySQL.</div>
+          <div class="ach-rarity ach-purple">EPIC</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="3">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">⚡</div>
+          <div class="ach-name">JavaScript Explorer</div>
+          <div class="ach-desc">Conquered the DOM, tamed async code, and built interactive experiences.</div>
+          <div class="ach-rarity ach-blue">RARE</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="4">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🎭</div>
+          <div class="ach-name">UI Design Specialist</div>
+          <div class="ach-desc">Elevated from pixel-pusher to experience architect. Design that converts.</div>
+          <div class="ach-rarity ach-gold">GOLD</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="5">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🌐</div>
+          <div class="ach-name">Full-Stack Ascension</div>
+          <div class="ach-desc">United front and back — full ownership of the entire web stack.</div>
+          <div class="ach-rarity ach-purple">EPIC</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="6">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">📱</div>
+          <div class="ach-name">Mobile Pioneer</div>
+          <div class="ach-desc">Ventured beyond the browser into native mobile territory with Flutter.</div>
+          <div class="ach-rarity ach-blue">RARE</div>
+        </div>
+
+        <div class="ach-card unlocked reveal-ach" data-delay="7">
+          <div class="ach-glow"></div>
+          <div class="ach-badge-icon">🔬</div>
+          <div class="ach-name">Systems Architect</div>
+          <div class="ach-desc">Designed and built a production management system used by real users.</div>
+          <div class="ach-rarity ach-purple">EPIC</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section id="contact">
+    <div class="boss-bg"></div>
+    <div class="boss-fog"></div>
+    <div class="section-inner contact-inner">
+      <div class="section-tag">⚔ FINAL BOSS ROOM</div>
+      <h2 class="section-title">CHALLENGE THE <span class="accent-text">DEVELOPER</span></h2>
+      <p class="boss-sub">You've explored the realm. You've seen the skills, quests, and conquests.<br>Now — do you dare make contact? Issue a challenge. Start a quest together.</p>
+
+      <div class="boss-card">
+        <div class="boss-card-corner tl"></div>
+        <div class="boss-card-corner tr"></div>
+        <div class="boss-card-corner bl"></div>
+        <div class="boss-card-corner br"></div>
+        <div class="boss-name">REJOICE OKORIE</div>
+        <div class="boss-title">The Full-Stack Sorcerer</div>
+        <div class="boss-hp">
+          <div class="boss-hp-label">AVAILABILITY ▸</div>
+          <div class="boss-hp-bar-bg"><div class="boss-hp-bar"></div></div>
+          <div class="boss-hp-val">OPEN TO WORK</div>
+        </div>
+      </div>
+
+      <div class="contact-channels">
+        <a href="mailto:rejoice@example.com" class="channel-card">
+          <div class="channel-icon">📧</div>
+          <div class="channel-label">EMAIL</div>
+          <div class="channel-val">rejoice@example.com</div>
+          <div class="channel-action">Send Message →</div>
+        </a>
+        <a href="tel:+2340000000000" class="channel-card">
+          <div class="channel-icon">📞</div>
+          <div class="channel-label">PHONE</div>
+          <div class="channel-val">+234 000 000 0000</div>
+          <div class="channel-action">Call Now →</div>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="channel-card">
+          <div class="channel-icon">💼</div>
+          <div class="channel-label">LINKEDIN</div>
+          <div class="channel-val">Rejoice Okorie</div>
+          <div class="channel-action">Connect →</div>
+        </a>
+        <a href="https://github.com" target="_blank" class="channel-card">
+          <div class="channel-icon">🐙</div>
+          <div class="channel-label">GITHUB</div>
+          <div class="channel-val">@rejoice-dev</div>
+          <div class="channel-action">View Code →</div>
+        </a>
+      </div>
+
+      <button class="btn btn-primary btn-start-quest" id="startQuestBtn">
+        ⚔ START QUEST
+      </button>
+
+      <div class="quest-modal-overlay" id="questOverlay">
+        <div class="quest-modal">
+          <div class="qm-corner tl"></div><div class="qm-corner tr"></div>
+          <div class="qm-corner bl"></div><div class="qm-corner br"></div>
+          <h3 class="qm-title">⚔ NEW QUEST INITIATED</h3>
+          <p class="qm-sub">Choose your method of contact to begin the collaboration quest.</p>
+          <div class="qm-options">
+            <a href="mailto:rejoice@example.com" class="qm-option">
+              <span>📧</span> Send an Email
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="qm-option">
+              <span>💼</span> LinkedIn Message
+            </a>
+            <a href="tel:+2340000000000" class="qm-option">
+              <span>📞</span> Direct Call
+            </a>
+          </div>
+          <button class="qm-close" id="questModalClose">✕ Retreat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-emblem">⚔</span>
+        <span>REJOICE OKORIE</span>
+      </div>
+      <p class="footer-copy">© 2026 · Crafted with 💜 and 10,000 XP · All quests reserved.</p>
+      <div class="footer-lvl">
+        <span class="lvl-badge">LVL 22</span>
+        <span class="footer-status">ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- XP Gain Toast -->
+  <div class="xp-toast" id="xpToast">+ XP GAINED</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
